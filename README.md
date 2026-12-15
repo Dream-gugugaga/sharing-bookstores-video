@@ -8,6 +8,14 @@
 - 直接播放视频文件：https://dream-gugugaga.github.io/sharing-bookstores-video/Sharing_Bookstores_4m50_preview_720p.mp4
 - 仓库内文件：[`Sharing_Bookstores_4m50_preview_720p.mp4`](./Sharing_Bookstores_4m50_preview_720p.mp4)
 
+## 口播录制稿（v3）
+
+- PDF 在线预览：https://dream-gugugaga.github.io/sharing-bookstores-video/Voiceover_Recording_Script_v3.pdf
+- 可编辑 Word：[`Voiceover_Recording_Script_v3.docx`](./Voiceover_Recording_Script_v3.docx)
+- PDF 文件：[`Voiceover_Recording_Script_v3.pdf`](./Voiceover_Recording_Script_v3.pdf)
+
+按 23 镜逐句整理：每句英文、目标秒数、重读/停顿/语气提示；镜 17 与镜 19 各有 15 秒个人段示例和填空模板；另附录音设置、发音小抄、录完检查清单与后期对齐步骤。全篇约 653 词，纯口播约 253 秒，加气口约 270 秒，成片 290 秒。
+
 ## 视频规格
 
 | 项目 | 内容 |
