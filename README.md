@@ -16,6 +16,14 @@
 
 按 23 镜逐句整理：每句英文、目标秒数、重读/停顿/语气提示；镜 17 与镜 19 各有 15 秒个人段示例和填空模板；另附录音设置、发音小抄、录完检查清单与后期对齐步骤。全篇约 653 词，纯口播约 253 秒，加气口约 270 秒，成片 290 秒。
 
+## 背景音乐时间表（v3）
+
+- PDF 在线预览：https://dream-gugugaga.github.io/sharing-bookstores-video/BGM_Cue_Sheet_v3.pdf
+- 可编辑 Word：[`BGM_Cue_Sheet_v3.docx`](./BGM_Cue_Sheet_v3.docx)
+- 文件：[`BGM_Cue_Sheet_v3.pdf`](./BGM_Cue_Sheet_v3.pdf)
+
+按 8 个情绪段和 23 个镜头给出配乐/入点/音量建议，含 8 首主选、8 首备选、国内来源页与版权提醒。仅为选曲规划：没有下载音频，也没有把音乐混入成片。
+
 ## 视频规格
 
 | 项目 | 内容 |
